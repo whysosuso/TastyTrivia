@@ -1436,10 +1436,11 @@
     }
     .archive-row:first-child { border-top: none; }
     .archive-row .ar-date {
-      flex: 0 0 72px;
+      flex: 0 0 76px;
       font-weight: 700;
       color: var(--accent-red);
       letter-spacing: 0.5px;
+      white-space: nowrap;
     }
     .archive-row .ar-theme {
       flex: 0 0 auto;
@@ -1467,10 +1468,32 @@
       font-size: 0.85rem;
     }
     @media (max-width: 560px) {
-      .archive-row { flex-wrap: wrap; gap: 0.1rem 0.6rem; }
-      .archive-row .ar-date { flex-basis: 64px; }
-      .archive-row .ar-venue { flex-basis: 100%; order: 3; font-size: 0.78rem; color: var(--text-muted); }
-      .archive-row .ar-city { order: 2; }
+      .archive-title { font-size: 1.3rem; }
+      .archive-chips { gap: 0.4rem; }
+      .archive-chip {
+        font-size: 0.7rem;
+        padding: 0.35rem 0.7rem;
+        border-width: 2px;
+        box-shadow: 2px 2px 0 var(--text-main);
+      }
+      .archive-list { max-height: 60vh; }
+      .archive-row {
+        flex-wrap: wrap;
+        row-gap: 0.15rem;
+        column-gap: 0.5rem;
+        padding: 0.55rem 0.75rem;
+        font-size: 0.8rem;
+      }
+      .archive-row .ar-date { flex: 0 0 auto; order: 1; }
+      .archive-row .ar-theme { order: 2; }
+      .archive-row .ar-city { order: 3; margin-left: auto; }
+      .archive-row .ar-venue {
+        flex-basis: 100%;
+        order: 4;
+        font-size: 0.75rem;
+        color: var(--text-muted);
+        margin-top: 0.05rem;
+      }
     }
 
     .faq-section {
@@ -1537,9 +1560,9 @@
 <body>
   <div class="ticker-container" role="region" aria-label="Site notices">
     <div class="ticker-content" aria-hidden="false">
-      <span class="ticker-text">★★★ 6 CITIES ★ 2000+ PLAYERS ★ 100% FUN ★ JOIN NOW ★★★</span>
-      <span class="ticker-text">★★★ 6 CITIES ★ 2000+ PLAYERS ★ 100% FUN ★ JOIN NOW ★★★</span>
-      <span class="ticker-text">★★★ 6 CITIES ★ 2000+ PLAYERS ★ 100% FUN ★ JOIN NOW ★★★</span>
+      <span class="ticker-text">★★★ 6 CITIES ★ 3500+ PLAYERS ★ 100% FUN ★ JOIN NOW ★★★</span>
+      <span class="ticker-text">★★★ 6 CITIES ★ 3500+ PLAYERS ★ 100% FUN ★ JOIN NOW ★★★</span>
+      <span class="ticker-text">★★★ 6 CITIES ★ 3500+ PLAYERS ★ 100% FUN ★ JOIN NOW ★★★</span>
     </div>
   </div>
 
@@ -2406,8 +2429,8 @@
       ["2025-06-06", "", "Atta Galatta", "Bangalore"],
       ["2025-06-21", "", "The Space", "Bhubaneswar"],
       ["2025-07-05", "", "The Hedgehog Cafe", "Chandigarh"],
-      ["2025-07-25", "Horn OK", "JugMug Thela", "Delhi"],
-      ["2025-07-26", "Horn OK", "CND Speakeasy", "Gurgaon"],
+      ["2025-07-25", "Horn OK Quiz", "JugMug Thela", "Delhi"],
+      ["2025-07-26", "Horn OK Quiz", "CND Speakeasy", "Gurgaon"],
       ["2025-08-02", "", "BIC", "Bangalore"],
       ["2025-09-06", "", "Samagata", "Bangalore"],
       ["2025-09-12", "", "Underline Centre", "Bangalore"],
