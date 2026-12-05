@@ -1339,6 +1339,140 @@
     }
 
     /* ===== FAQ ===== */
+    /* ===== Past shows archive ===== */
+    .archive-section {
+      max-width: 800px;
+      margin: 3rem auto;
+      padding: 0 1rem;
+    }
+    .archive-title {
+      font-family: 'Oswald', sans-serif; font-weight: 700; text-transform: uppercase;
+      font-size: 1.82rem;
+      color: var(--accent-red);
+      letter-spacing: 2px;
+      text-align: center;
+      line-height: 1.4;
+      margin-bottom: 0.4rem;
+    }
+    .archive-count {
+      font-family: 'Oswald', sans-serif;
+      font-style: italic;
+      font-weight: 500;
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+      text-align: center;
+      margin-bottom: 1.25rem;
+    }
+    .archive-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      justify-content: center;
+      margin-bottom: 0.25rem;
+    }
+    .archive-chip {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 600;
+      font-size: 0.78rem;
+      letter-spacing: 1px;
+      padding: 0.45rem 0.9rem;
+      background: var(--card-bg);
+      color: var(--accent-navy);
+      border: 3px solid var(--text-main);
+      border-radius: 20px;
+      box-shadow: 3px 3px 0 var(--text-main);
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .archive-chip:hover {
+      transform: translate(-1px, -1px);
+      box-shadow: 4px 4px 0 var(--text-main);
+    }
+    .archive-chip.active {
+      background: var(--accent-red);
+      color: #fff;
+    }
+    .archive-list {
+      border: 3px solid var(--text-main);
+      border-radius: 14px 4px 14px 4px;
+      box-shadow: 4px 4px 0 var(--text-main);
+      background: var(--card-bg);
+      margin-top: 1rem;
+      max-height: 340px;
+      overflow-y: auto;
+      overflow-x: hidden;
+    }
+    .archive-list::-webkit-scrollbar { width: 10px; }
+    .archive-list::-webkit-scrollbar-track { background: var(--progress-bg); }
+    .archive-list::-webkit-scrollbar-thumb { background: var(--text-main); border-radius: 8px; }
+    .archive-group-head { position: sticky; top: 0; z-index: 2; }
+    .archive-group-head {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 0.82rem;
+      letter-spacing: 1.5px;
+      color: #fff;
+      background: var(--accent-navy);
+      padding: 0.5rem 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .archive-group-count {
+      font-size: 0.68rem;
+      opacity: 0.85;
+    }
+    .archive-row {
+      display: flex;
+      align-items: baseline;
+      gap: 0.75rem;
+      padding: 0.55rem 0.9rem;
+      border-top: 1px solid rgba(0,0,0,0.08);
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.82rem;
+      line-height: 1.4;
+    }
+    .archive-row:first-child { border-top: none; }
+    .archive-row .ar-date {
+      flex: 0 0 72px;
+      font-weight: 700;
+      color: var(--accent-red);
+      letter-spacing: 0.5px;
+    }
+    .archive-row .ar-theme {
+      flex: 0 0 auto;
+      font-weight: 600;
+      color: var(--accent-navy);
+    }
+    .archive-row .ar-venue {
+      flex: 1 1 auto;
+      color: var(--text-main);
+      min-width: 0;
+    }
+    .archive-row .ar-city {
+      flex: 0 0 auto;
+      font-style: italic;
+      font-weight: 500;
+      color: var(--text-muted);
+      letter-spacing: 0.5px;
+    }
+    .archive-empty {
+      padding: 1.25rem 0.9rem;
+      text-align: center;
+      font-family: 'Oswald', sans-serif;
+      font-style: italic;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+    @media (max-width: 560px) {
+      .archive-row { flex-wrap: wrap; gap: 0.1rem 0.6rem; }
+      .archive-row .ar-date { flex-basis: 64px; }
+      .archive-row .ar-venue { flex-basis: 100%; order: 3; font-size: 0.78rem; color: var(--text-muted); }
+      .archive-row .ar-city { order: 2; }
+    }
+
     .faq-section {
       max-width: 800px;
       margin: 3rem auto;
@@ -1421,6 +1555,7 @@
       <li><a href="#fringe-fund" class="nav-drawer-link">✈️ FRINGE FUND</a></li>
       <li><a href="#the-vibe" class="nav-drawer-link">📸 THE VIBE</a></li>
       <li><a href="#venues" class="nav-drawer-link">🏛️ VENUES</a></li>
+      <li><a href="#past-shows" class="nav-drawer-link">📜 PAST SHOWS</a></li>
       <li><a href="#faqs" class="nav-drawer-link">❓ FAQS</a></li>
       <li><a href="#follow-us" class="nav-drawer-link">💬 FOLLOW US</a></li>
     </ul>
@@ -1624,6 +1759,13 @@
           <div class="partner-item"><img src="https://i.ibb.co/WWBx0K7r/Whats-App-Image-2025-10-26-at-00-08-32.jpg" alt="Partner 7" loading="lazy" decoding="async" onerror="handleImageError(this)"></div>
         </div>
       </div>
+    </section>
+
+    <section class="archive-section" id="past-shows" aria-label="Past shows">
+      <h2 class="archive-title">EVERY SHOW SO FAR</h2>
+      <p class="archive-count" id="archiveCount"></p>
+      <div class="archive-chips" id="archiveChips" role="tablist" aria-label="Filter past shows by city"></div>
+      <div class="archive-list" id="archiveList"></div>
     </section>
 
     <section class="faq-section" id="faqs" aria-label="Frequently asked questions">
@@ -2258,6 +2400,136 @@
       }
     }
 
+    /* ===== Past shows archive ===== */
+    // [date(ISO), theme, venue, city]. Theme "" = not recorded (2025 shows).
+    var ARCHIVE_EVENTS = [
+      ["2025-06-06", "", "Atta Galatta", "Bangalore"],
+      ["2025-06-21", "", "The Space", "Bhubaneswar"],
+      ["2025-07-05", "", "The Hedgehog Cafe", "Chandigarh"],
+      ["2025-07-25", "Horn OK", "JugMug Thela", "Delhi"],
+      ["2025-07-26", "Horn OK", "CND Speakeasy", "Gurgaon"],
+      ["2025-08-02", "", "BIC", "Bangalore"],
+      ["2025-09-06", "", "Samagata", "Bangalore"],
+      ["2025-09-12", "", "Underline Centre", "Bangalore"],
+      ["2025-09-14", "", "Underline Centre", "Bangalore"],
+      ["2025-10-02", "", "Museum of Goa", "Goa"],
+      ["2025-10-10", "", "Underline Centre", "Bangalore"],
+      ["2025-10-12", "", "Museum of Photography", "Bangalore"],
+      ["2025-10-24", "", "Underline Centre", "Bangalore"],
+      ["2025-11-21", "", "Underline Centre", "Bangalore"],
+      ["2025-11-22", "", "Underline Centre", "Bangalore"],
+      ["2025-11-28", "", "Three Chariots Coffee", "Bhubaneswar"],
+      ["2025-12-07", "", "Science Gallery Bangalore", "Bangalore"],
+      ["2025-12-12", "", "Beku Cafe", "Bangalore"],
+      ["2025-12-26", "", "Underline Centre", "Bangalore"],
+      ["2026-01-02", "All Things Blr", "Underline Centre", "Bangalore"],
+      ["2026-01-10", "All Things Blr", "Beku Cafe", "Bangalore"],
+      ["2026-01-16", "Asia on a Thali", "Underline Centre", "Bangalore"],
+      ["2026-02-07", "Asia on a Thali", "Beku Cafe", "Bangalore"],
+      ["2026-02-11", "Horn OK Quiz", "Underline Centre", "Bangalore"],
+      ["2026-02-27", "Horn OK Quiz", "Underline Centre", "Bangalore"],
+      ["2026-03-07", "Horn OK Quiz", "Beku Cafe", "Bangalore"],
+      ["2026-03-14", "", "Underline Centre", "Bangalore"],
+      ["2026-03-25", "", "Underline Centre", "Bangalore"],
+      ["2026-03-28", "", "Beku Cafe", "Bangalore"],
+      ["2026-04-11", "", "Underline Centre", "Bangalore"],
+      ["2026-04-17", "", "Tiny Sushi", "Bangalore"],
+      ["2026-04-18", "", "Beku Cafe", "Bangalore"],
+      ["2026-04-24", "", "Underline Centre", "Bangalore"],
+      ["2026-05-16", "Annual Function", "Underline Centre", "Bangalore"],
+      ["2026-05-23", "Annual Function", "Beku Cafe", "Bangalore"],
+      ["2026-05-29", "Annual Function", "Underline Centre", "Bangalore"],
+      ["2026-06-13", "Crime Scene", "Underline Centre", "Bangalore"],
+      ["2026-06-20", "Crime Scene", "Beku Cafe", "Bangalore"],
+      ["2026-06-26", "Entertainment", "Underline Centre", "Bangalore"],
+      ["2026-07-05", "Crime Scene", "Beku Cafe", "Bangalore"],
+      ["2026-07-18", "Crime Scene", "Underline Centre", "Bangalore"],
+      ["2026-07-25", "Hunger Games", "Beku Cafe", "Bangalore"],
+      ["2026-07-29", "", "Underline Centre", "Bangalore"],
+      ["2026-09-12", "Entertainment", "Shack Coffee Co.", "Delhi"],
+      ["2026-09-13", "Gossip", "Beku Cafe", "Bangalore"],
+      ["2026-09-27", "Gossip", "Beku Cafe", "Bangalore"],
+      ["2026-10-10", "Gossip", "Underline Centre", "Bangalore"],
+      ["2026-10-11", "Gossip", "Shack Coffee Co.", "Delhi"],
+      ["2026-10-24", "Crime Scene", "Shack Coffee Co.", "Delhi"],
+      ["2026-11-15", "Entertainment", "Sanctuary Creative Studio", "Bangalore"],
+      ["2026-11-20", "Annual Function", "Shack Coffee Co.", "Delhi"],
+      ["2026-12-05", "Annual Function", "Sanctuary Creative Studio", "Bangalore"]
+    ];
+
+    function initArchive() {
+      var listEl = document.getElementById('archiveList');
+      var chipsEl = document.getElementById('archiveChips');
+      if (!listEl || !chipsEl) return;
+      var countEl = document.getElementById('archiveCount');
+      var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+
+      function fmtDate(iso) {
+        var p = iso.split('-');
+        return MONTHS[parseInt(p[1],10)-1] + ' ' + parseInt(p[2],10) + ' ’' + p[0].slice(2);
+      }
+
+      // Only past events (before today). Newest first.
+      var now = new Date();
+      var events = ARCHIVE_EVENTS.filter(function(e) {
+        return new Date(e[0] + 'T23:59:59') < now;
+      }).sort(function(a, b) { return a[0] < b[0] ? 1 : -1; });
+
+      // Cities, ordered by how many shows each has (most first).
+      var cityCounts = {};
+      events.forEach(function(e) { cityCounts[e[3]] = (cityCounts[e[3]] || 0) + 1; });
+      var cities = Object.keys(cityCounts).sort(function(a, b) { return cityCounts[b] - cityCounts[a]; });
+      var totalCities = cities.length;
+
+      var activeCity = 'all';
+
+      function rowHTML(e) {
+        var theme = e[1] ? '<span class="ar-theme">' + e[1] + '</span>' : '';
+        return '<div class="archive-row">' +
+          '<span class="ar-date">' + fmtDate(e[0]) + '</span>' +
+          theme +
+          '<span class="ar-venue">' + e[2] + '</span>' +
+          '<span class="ar-city">' + e[3] + '</span>' +
+          '</div>';
+      }
+
+      function render() {
+        var rows = (activeCity === 'all') ? events :
+          events.filter(function(e) { return e[3] === activeCity; });
+
+        if (activeCity === 'all') {
+          countEl.textContent = '50+ shows across ' + totalCities + ' cities';
+        } else {
+          countEl.textContent = rows.length + (rows.length === 1 ? ' show' : ' shows') + ' in ' + activeCity;
+        }
+
+        listEl.innerHTML = rows.length ?
+          rows.map(rowHTML).join('') :
+          '<div class="archive-empty">No shows here yet.</div>';
+        listEl.scrollTop = 0;
+      }
+
+      // Build chips: All + one per city.
+      function makeChip(label, value) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'archive-chip' + (value === activeCity ? ' active' : '');
+        b.textContent = label;
+        b.setAttribute('role', 'tab');
+        b.addEventListener('click', function() {
+          activeCity = value;
+          chipsEl.querySelectorAll('.archive-chip').forEach(function(c) { c.classList.remove('active'); });
+          b.classList.add('active');
+          render();
+        });
+        return b;
+      }
+      chipsEl.appendChild(makeChip('All cities', 'all'));
+      cities.forEach(function(c) { chipsEl.appendChild(makeChip(c, c)); });
+
+      render();
+    }
+
     window.addEventListener('load', function() {
       updateEventStates();
       optimisePartners();
@@ -2265,6 +2537,7 @@
       initVibeCarousel();
       initSoundToggle();
       initNavDrawer();
+      initArchive();
       showPopup();
     });
     window.addEventListener('resize', optimisePartners);
